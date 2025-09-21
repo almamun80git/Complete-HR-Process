@@ -1,0 +1,30 @@
+digraph HRProcess {
+  rankdir=LR;
+  step1 [label="Workforce Planning"];
+  step2 [label="Job Analysis & Design"];
+  step3 [label="Recruitment"];
+  step4 [label="Selection"];
+  step5 [label="Offer & Onboarding"];
+  step6 [label="Training & Development"];
+  step7 [label="Performance Management"];
+  step8 [label="Compensation & Benefits"];
+  step9 [label="Employee Engagement"];
+  step10 [label="Compliance & Legal"];
+  step11 [label="HR Technology & Analytics"];
+  step12 [label="Employee Relations"];
+  step13 [label="Career Development & Succession Planning"];
+  step14 [label="Offboarding & Exit Management"];
+  step1 -> step2;
+  step2 -> step3;
+  step3 -> step4;
+  step4 -> step5;
+  step5 -> step6;
+  step6 -> step7;
+  step7 -> step8;
+  step8 -> step9;
+  step9 -> step10;
+  step10 -> step11;
+  step11 -> step12;
+  step12 -> step13;
+  step13 -> step14;
+}
